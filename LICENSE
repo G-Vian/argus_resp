@@ -1,0 +1,32 @@
+ARGOS - acompanhamento semanal das fichas de meningite
+Aviso de autoria e licença
+
+Autor: Gabriel Vinicius Vian (https://github.com/G-Vian), 2026
+
+AUTORIA
+Gabriel Vinicius Vian concebeu, escreveu e mantém o código e a documentação
+deste repositório. O Argos foi desenvolvido para a vigilância das meningites na
+Divisão de Doenças de Transmissão Respiratória do Centro de Vigilância
+Epidemiológica (CVE/CCD/SES-SP).
+
+O direito do autor de reivindicar a autoria do programa, a qualquer tempo,
+está assegurado pelo art. 2º, § 1º, da Lei nº 9.609/1998. A titularidade dos
+direitos patrimoniais segue o art. 4º da mesma lei.
+
+TERMOS
+Todos os direitos reservados. Este aviso não concede permissão para copiar,
+modificar, redistribuir ou usar o código fora do CVE/SES-SP; isso depende de
+autorização por escrito. Qualquer uso autorizado, inteiro ou parcial, inclusive
+em versões derivadas, deve manter este aviso e o crédito ao autor.
+
+COMO CITAR
+Vian, G. V. (2026). Argos: acompanhamento semanal das fichas de meningite
+[programa de computador]. https://github.com/G-Vian/argus_resp
+
+DADOS
+Este repositório não contém dados de pacientes. As planilhas geradas pelo
+Argos e o histórico (argos_historico.rds) têm dados nominais e nunca devem ser
+enviados a ele.
+
+O programa é fornecido "no estado em que se encontra", sem garantias de
+qualquer tipo. O autor não responde por danos decorrentes do seu uso.
